@@ -33,4 +33,4 @@ Simple web pages built to understand structure, styling, and layouts.
 ---
 
 ## 📫 Connect With Me
-- Email: ansh2474@gmail.com
+- Email: anshg2474@gmail.com
